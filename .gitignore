@@ -1,0 +1,25 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Editores de texto
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Node modules (si usas node)
+node_modules/
+npm-debug.log
+
+# Archivos temporales
+*.tmp
+*.log
+.env
+
+# Archivos de compilación
+dist/
+build/
